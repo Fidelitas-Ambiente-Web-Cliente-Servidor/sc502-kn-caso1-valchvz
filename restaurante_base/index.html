@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Bella Tavola</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍽️ Restaurante Bella Tavola</h1>
+        <p>Sabores especiales para momentos inolvidables</p>
+    </header>
+
+    <main>
+
+        <!-- MENU -->
+        <section>
+
+            <h2>Nuestro Menú</h2>
+
+            <div class="botones-filtro">
+
+                <button id="btnTodos">Todos</button>
+
+                <button id="btnEntrada">Entradas</button>
+
+                <button id="btnPlato">Platos Fuertes</button>
+
+                <button id="btnPostre">Postres</button>
+
+            </div>
+
+            <div id="contenedorMenu">
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <!-- FORMULARIO -->
+        <section>
+
+            <h2>Reservar Mesa</h2>
+
+            <form id="form-reserva">
+
+                <label>Nombre completo</label>
+                <input type="text" id="nombre">
+
+                <div id="errorNombre" class="error-campo"></div>
+
+
+                <label>Correo electrónico</label>
+                <input type="email" id="correo">
+
+                <div id="errorCorreo" class="error-campo"></div>
+
+
+                <label>Fecha</label>
+                <input type="date" id="fecha">
+
+                <div id="errorFecha" class="error-campo"></div>
+
+
+                <label>Hora</label>
+
+                <select id="hora">
+
+                    <option>12:00</option>
+                    <option>13:00</option>
+                    <option>18:00</option>
+                    <option>19:00</option>
+                    <option>20:00</option>
+
+                </select>
+
+
+                <label>Número de personas</label>
+
+                <input type="number" id="personas">
+
+                <div id="errorPersonas" class="error-campo"></div>
+
+
+                <label>Comentarios</label>
+
+                <textarea id="comentarios"></textarea>
+
+                <br>
+
+                <button type="submit" id="btnReservar" disabled>
+
+                    Reservar
+
+                </button>
+
+                <div id="mensaje"></div>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>Reservas Registradas</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Personas</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaReservas">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <div class="resumen-reservas" id="resumen">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./js/app.js"></script>
+
+</body>
+
+</html>

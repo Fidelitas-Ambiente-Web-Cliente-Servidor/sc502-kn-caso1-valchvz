@@ -1,0 +1,99 @@
+body{
+    background-color:#FFF7F5;
+    font-family: Arial, sans-serif;
+    color:#555;
+}
+
+header{
+    background-color:#F9D5D3;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    color:#7D5A5A;
+}
+
+h2{
+    color:#9D8189;
+}
+
+button{
+    background-color:#D8E2DC;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#C9ADA7;
+}
+
+button.activo{
+    background-color:#C9ADA7;
+}
+
+#contenedorMenu{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card-plato{
+
+    background-color:white;
+
+    width:280px;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0px 0px 10px lightgray;
+
+}
+
+.error-campo{
+
+    color:red;
+
+    font-size:14px;
+
+}
+
+.fila-reserva{
+
+    background-color: #F9D5D3;
+
+}
+
+.resumen-reservas{
+
+    margin-top:20px;
+
+    padding:20px;
+
+    background-color:#EAE4E9;
+
+    border-radius:15px;
+
+}
+
+table{
+
+    width:100%;
+
+}
+
+th{
+
+    background-color:#D8E2DC;
+
+}
+
+td,th{
+
+    padding:10px;
+
+}
